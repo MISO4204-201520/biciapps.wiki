@@ -12,7 +12,7 @@ biciApps
 
 ### [<span class="octicon octicon-link"></span>](#designer-templates)Integrantes
 
-#### Nombre: Jhon Fredy Gutierrez Quiceno
+##### Nombre: Jhon Fredy Gutierrez Quiceno
 
 Usuario (GIT): <a href="http://github.com/jfgutierrezq">jfgutierrezq</a>
 
