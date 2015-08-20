@@ -44,7 +44,7 @@ ________________________________________________________________________________
 
 #####Acerca de mí:
 Ingeniería de Sistemas  de la Universidad Industrial de Santander. Actualmente trabajo como consultora en Halliburton, una empresa dedicada a la prestación de servicios a las compañías del sector de Hidrocarburos. LLevo un año de experiencia trabajando en el soporte a usuarios en las aplicaciones ofrecidas por la empresa y en la acreditación a nivel de software y hardware de una plataforma desarrollada para Ecopetrol.
-
+__________________________________________________________________________________________________________________
 #####Nombre: Luis Esteban Flórez Salamanca
 
 #####Usuario (GIT): <a href="http://github.com/le99">le99</a>
@@ -64,7 +64,7 @@ Como desarrollador participar en el diseño, implementación, pruebas y document
 
 #####Acerca de mí:
 Estudiante de último semestre de ingeniería de sistemas y computación de la Universidad de los Andes nacido en Bogotá, Colombia. Desarrolla principalmente en Java, ha desarrollado aplicaciones en Java EE, Android y Django en Python sobre Heroku. Además cuenta con experiencia usando metodologías ágiles, principalmente SCRUM.
-
+__________________________________________________________________________________________________________________
 #####Nombre: Omar Albeiro Camacho Zabala
 
 #####Usuario (GIT):<a href="https://github.com/omarcz27">omarcz27</a>
@@ -81,7 +81,7 @@ Estudiante de último semestre de ingeniería de sistemas y computación de la U
 
 #####Acerca de mí: 
 Ing. Electrónico de la Escuela Colombiana de Ingeniería Julio Garavito. Con más de 5 años de experiencia en el diseño, implementación y desarrollo de software, empleando arquitecturas multicapas. He participado en la creación de varios proyectos en empresas nacionales y multinacionales. Tengo experiencia en la elaboración de aplicaciones Windows, Web ASP.NET, Web ASP.NET MVC, HTML5, CSS, JavaScript y jQuery. Para la creación de servicios web manejando tecnologías como WCF y ASP.NET Web API, empleando diferentes versiones de Visual Studio y utilizando como lenguaje de programación C#.
-
+__________________________________________________________________________________________________________________
 #####Nombre: Germán Leonardo Rojas Muñoz
 
 #####Usuario (GIT): <a href="http://github.com/germanrojas">germanrojas</a>
@@ -99,7 +99,7 @@ Ing. Electrónico de la Escuela Colombiana de Ingeniería Julio Garavito. Con m�
 
 #####Acerca de mí: 
 Ingeniero electrónico de la Escuela Colombiana de Ingeniería, nacido en Bogotá, apasionado por el desarrollo y la solución de problemas tecnológicos, actualmente trabaja en Nivel 7 como líder de desarrollo, experiencia en uso de metodologías ágiles de desarrollo y de gestión.
-
+__________________________________________________________________________________________________________________
 ### [<span class="octicon octicon-link"></span>](#welcome-to-github-pages)Familia de Productos
 
 #####BiciRoute: 
@@ -131,7 +131,7 @@ Consulta de estadísticas para el negocio de bicicletas (se une con clientes efe
 <li>Ver número de notificaciones push enviadas por descuentos creados vs el promedio de todos los establecimientos.</li>
 <li>Ver los usuarios que más visitan el BiciMarket del establecimiento.</li>
 </ul>
-
+__________________________________________________________________________________________________________________
 ### [<span class="octicon octicon-link"></span>](#welcome-to-github-pages)Metodología de desarrollo
 
 Se trabajará con metodología ágil de tipo scrum con sprints cada 3 semanas
