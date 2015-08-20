@@ -14,11 +14,11 @@ biciApps
 
 #####Nombre: Jhon Fredy Gutierrez Quiceno
 
-Usuario (GIT): <a href="http://github.com/jfgutierrezq">jfgutierrezq</a>
+#####Usuario (GIT): <a href="http://github.com/jfgutierrezq">jfgutierrezq</a>
 
-Rol: Líder de Proyecto
+#####Rol: Líder de Proyecto
 
-Responsabilidades:
+#####Responsabilidades:
 <ul>
 <li> Liderar la planeación y ejecución para asegurar cumplimiento de objetivos y alineación del proyecto. </li>
 <li> Gestionar roadmap de  implementación dentro del cronograma establecido.  </li>
@@ -26,15 +26,16 @@ Responsabilidades:
 <li> Facilitador efectivo en las reuniones de grupo del proyecto.  </li>
 </ul>
 
-Acerca de mí: Administrador de Sistemas Informáticos y Especialista en Gestión de Redes de Datos de la Universidad Nacional de Colombia con experiencia de 5 años en el área de análisis, diseño y desarrollo de sistemas de información. Actualmente labora en Heinsohn Business Technology como Ingeniero de desarrollo.
+#####Acerca de mí:
+Administrador de Sistemas Informáticos y Especialista en Gestión de Redes de Datos de la Universidad Nacional de Colombia con experiencia de 5 años en el área de análisis, diseño y desarrollo de sistemas de información. Actualmente labora en Heinsohn Business Technology como Ingeniero de desarrollo.
 
-Nombre: María Fernanda Calderón Pérez
+#####Nombre: María Fernanda Calderón Pérez
 
-Usuario (GIT):<a href="http://github.com/fercalderon">fercalderon</a>
+#####Usuario (GIT):<a href="http://github.com/fercalderon">fercalderon</a>
 
-Rol: Líder de arquitectura
+#####Rol: Líder de arquitectura
 
-Responsabilidades:
+#####Responsabilidades:
 
 <ul>
 <li>Definir una arquitectura de referencia adecuada para el desarrollo de la línea de producción</li>
@@ -42,15 +43,16 @@ Responsabilidades:
 <li>Lograr un buen trabajo conjunto entre el equipo </li>
 </ul>
 
-Acerca de mí: Ingeniería de Sistemas  de la Universidad Industrial de Santander. Actualmente trabajo como consultora en Halliburton, una empresa dedicada a la prestación de servicios a las compañías del sector de Hidrocarburos. LLevo un año de experiencia trabajando en el soporte a usuarios en las aplicaciones ofrecidas por la empresa y en la acreditación a nivel de software y hardware de una plataforma desarrollada para Ecopetrol.
+#####Acerca de mí:
+Ingeniería de Sistemas  de la Universidad Industrial de Santander. Actualmente trabajo como consultora en Halliburton, una empresa dedicada a la prestación de servicios a las compañías del sector de Hidrocarburos. LLevo un año de experiencia trabajando en el soporte a usuarios en las aplicaciones ofrecidas por la empresa y en la acreditación a nivel de software y hardware de una plataforma desarrollada para Ecopetrol.
 
-Nombre: Luis Esteban Flórez Salamanca
+#####Nombre: Luis Esteban Flórez Salamanca
 
-Usuario (GIT): <a href="http://github.com/le99">le99</a>
+#####Usuario (GIT): <a href="http://github.com/le99">le99</a>
 
-Rol: Líder de desarrollo de activos
+#####Rol: Líder de desarrollo de activos
 
-Responsabilidades: 
+#####Responsabilidades: 
 
 Verificar que:
 <ul>
@@ -61,15 +63,16 @@ Verificar que:
 </ul>
 Como desarrollador participar en el diseño, implementación, pruebas y documentación de la línea de producto.
 
-Acerca de mí: Estudiante de último semestre de ingeniería de sistemas y computación de la Universidad de los Andes nacido en Bogotá, Colombia. Desarrolla principalmente en Java, ha desarrollado aplicaciones en Java EE, Android y Django en Python sobre Heroku. Además cuenta con experiencia usando metodologías ágiles, principalmente SCRUM.
+#####Acerca de mí:
+Estudiante de último semestre de ingeniería de sistemas y computación de la Universidad de los Andes nacido en Bogotá, Colombia. Desarrolla principalmente en Java, ha desarrollado aplicaciones en Java EE, Android y Django en Python sobre Heroku. Además cuenta con experiencia usando metodologías ágiles, principalmente SCRUM.
 
-Nombre: Omar Albeiro Camacho Zabala
+#####Nombre: Omar Albeiro Camacho Zabala
 
-Usuario (GIT):<a href="https://github.com/omarcz27">omarcz27</a>
+#####Usuario (GIT):<a href="https://github.com/omarcz27">omarcz27</a>
 
-Rol: Líder de desarrollo de producto
+#####Rol: Líder de desarrollo de producto
 
-Responsabilidades:
+#####Responsabilidades:
 <ul>
 <li>Velar por la reutilización de componentes de la línea de producto</li>
 <li>Identificar problemas relacionados con la reutilización de los componentes construidos</li>
@@ -77,15 +80,16 @@ Responsabilidades:
 <li>Verificar que la derivación del producto en concreto esté implementado por los componentes desarrollados de la línea de producto</li>
 </ul>
 
-Acerca de mí: Ing. Electrónico de la Escuela Colombiana de Ingeniería Julio Garavito. Con más de 5 años de experiencia en el diseño, implementación y desarrollo de software, empleando arquitecturas multicapas. He participado en la creación de varios proyectos en empresas nacionales y multinacionales. Tengo experiencia en la elaboración de aplicaciones Windows, Web ASP.NET, Web ASP.NET MVC, HTML5, CSS, JavaScript y jQuery. Para la creación de servicios web manejando tecnologías como WCF y ASP.NET Web API, empleando diferentes versiones de Visual Studio y utilizando como lenguaje de programación C#.
+#####Acerca de mí: 
+Ing. Electrónico de la Escuela Colombiana de Ingeniería Julio Garavito. Con más de 5 años de experiencia en el diseño, implementación y desarrollo de software, empleando arquitecturas multicapas. He participado en la creación de varios proyectos en empresas nacionales y multinacionales. Tengo experiencia en la elaboración de aplicaciones Windows, Web ASP.NET, Web ASP.NET MVC, HTML5, CSS, JavaScript y jQuery. Para la creación de servicios web manejando tecnologías como WCF y ASP.NET Web API, empleando diferentes versiones de Visual Studio y utilizando como lenguaje de programación C#.
 
-Nombre: Germán Leonardo Rojas Muñoz
+#####Nombre: Germán Leonardo Rojas Muñoz
 
-Usuario (GIT): <a href="http://github.com/germanrojas">germanrojas</a>
+#####Usuario (GIT): <a href="http://github.com/germanrojas">germanrojas</a>
 
-Rol: Líder de administración de la configuración
+#####Rol: Líder de administración de la configuración
 
-Responsabilidades:
+#####Responsabilidades:
 
 <ul>
 <li>Velar por el buen uso de las herramientas de desarrollo</li>
@@ -94,11 +98,13 @@ Responsabilidades:
 <li>Solucionar problemas relacionados con los ambientes de desarrollo.</li>
 </ul>
 
-Acerca de mí: Ingeniero electrónico de la Escuela Colombiana de Ingeniería, nacido en Bogotá, apasionado por el desarrollo y la solución de problemas tecnológicos, actualmente trabaja en Nivel 7 como líder de desarrollo, experiencia en uso de metodologías ágiles de desarrollo y de gestión.
+#####Acerca de mí: 
+Ingeniero electrónico de la Escuela Colombiana de Ingeniería, nacido en Bogotá, apasionado por el desarrollo y la solución de problemas tecnológicos, actualmente trabaja en Nivel 7 como líder de desarrollo, experiencia en uso de metodologías ágiles de desarrollo y de gestión.
 
 ### [<span class="octicon octicon-link"></span>](#welcome-to-github-pages)Familia de Productos
 
-BiciRoute:  Consulta de ciclo ruta dentro de la ciudad ( Incluye las notificaciones push de ofertas por cercanía)
+#####BiciRoute: 
+Consulta de ciclo ruta dentro de la ciudad ( Incluye las notificaciones push de ofertas por cercanía)
 
 <ul>
 <li>Poder encontrar rutas de llegada.</li>
@@ -107,7 +113,8 @@ BiciRoute:  Consulta de ciclo ruta dentro de la ciudad ( Incluye las notificacio
 <li>Recibir notificaciones push de descuentos de establecimientos cercanos.</li>
 </ul>
 
-BiciMarket: Catálogo en línea de productos, repuestos para los usuarios de la biciletas  ( Cuál es la empresa, que ofrece , compra y donde queda)
+#####BiciMarket: 
+Catálogo en línea de productos, repuestos para los usuarios de la biciletas  ( Cuál es la empresa, que ofrece , compra y donde queda)
 
 <ul>
 <li>Información de la empresa.</li>
@@ -116,7 +123,8 @@ BiciMarket: Catálogo en línea de productos, repuestos para los usuarios de la 
 <li>Incentivar compras a partir de descuentos que serán enviados a los usuarios cercanos.</li>
 </ul>
 
-BiciAnalytics: Consulta de estadísticas para el negocio de bicicletas (se une con clientes efectivos por descuentos y cuanta gente visitó tu sitio)
+#####BiciAnalytics:
+Consulta de estadísticas para el negocio de bicicletas (se une con clientes efectivos por descuentos y cuanta gente visitó tu sitio)
 
 <ul>
 <li>Comparar histórico de visitas al sitio web con las visitas promedio de todos los establecimientos, usando información de BiciMarket.</li>
