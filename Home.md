@@ -137,6 +137,8 @@ ________________________________________________________________________________
 ### [<span class="octicon octicon-link"></span>](#welcome-to-github-pages)Metodología de desarrollo
 
 Se trabajará con metodología ágil de tipo scrum con sprints cada 3 semanas
+__________________________________________________________________________________________________________________
+## Entregables
 
 ### [<span class="octicon octicon-link"></span>](#welcome-to-github-pages)Lean Canvas
 
