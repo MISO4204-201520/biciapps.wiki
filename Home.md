@@ -143,3 +143,6 @@ ________________________________________________________________________________
 ### [<span class="octicon octicon-link"></span>](#welcome-to-github-pages)Lean Canvas
 
 ![Lean Canvas](http://omarcz27.github.io/fivesoftwarehouse.github.io/images/ModeloCanvas.png)
+
+### [<span class="octicon octicon-link"></span>](#welcome-to-github-pages)Propuesta de negocio
+[Presentación Propuesta de Negocio (Diapositiva)](https://github.com/MISO4204-201520/biciapps/blob/master/PresentacionPropuestaDeNegocio.pptx)
