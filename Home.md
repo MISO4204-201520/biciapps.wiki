@@ -28,6 +28,7 @@ biciApps
 #####Acerca de mí:
 Administrador de Sistemas Informáticos y Especialista en Gestión de Redes de Datos de la Universidad Nacional de Colombia con experiencia de 5 años en el área de análisis, diseño y desarrollo de sistemas de información. Actualmente labora en Heinsohn Business Technology como Ingeniero de desarrollo.
 __________________________________________________________________________________________________________________
+<img src="https://avatars1.githubusercontent.com/u/13757385?v=3&s=400">
 #####Nombre: María Fernanda Calderón Pérez
 
 #####Usuario (GIT):<a href="http://github.com/fercalderon">fercalderon</a>
