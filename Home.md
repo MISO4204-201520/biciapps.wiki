@@ -146,3 +146,5 @@ ________________________________________________________________________________
 
 ### [<span class="octicon octicon-link"></span>](#welcome-to-github-pages)Propuesta de negocio
 [Presentación Propuesta de Negocio (Diapositiva)](https://github.com/MISO4204-201520/biciapps/blob/master/PresentacionPropuestaDeNegocio.pptx)
+
+[Presentacion](https://drive.google.com/drive/folders/0B4nF0EE4Unt-fnZxX2dBT0l3MXE2bEx3Qi1qWERVWmtDVzdMdkRjWHZPWUNVT3JVVDRSSEU)
