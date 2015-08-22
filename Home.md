@@ -65,7 +65,7 @@ Como desarrollador participar en el diseño, implementación, pruebas y document
 #####Acerca de mí:
 Estudiante de último semestre de ingeniería de sistemas y computación de la Universidad de los Andes nacido en Bogotá, Colombia. Desarrolla principalmente en Java, ha desarrollado aplicaciones en Java EE, Android y Django en Python sobre Heroku. Además cuenta con experiencia usando metodologías ágiles, principalmente SCRUM.
 __________________________________________________________________________________________________________________
-<img width:30px height:30px src="https://avatars2.githubusercontent.com/u/13757337?v=3&u=5ecf6e4c5b0eca1559cbd31fb8bc9718e162651a&s=140">
+<img src="https://avatars2.githubusercontent.com/u/13757337?v=3&u=5ecf6e4c5b0eca1559cbd31fb8bc9718e162651a&s=140">
 #####Nombre: Omar Albeiro Camacho Zabala
 
 #####Usuario (GIT):<a href="https://github.com/omarcz27">omarcz27</a>
