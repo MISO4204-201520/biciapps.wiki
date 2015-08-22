@@ -145,6 +145,4 @@ ________________________________________________________________________________
 ![Lean Canvas](http://omarcz27.github.io/fivesoftwarehouse.github.io/images/ModeloCanvas.png)
 
 ### [<span class="octicon octicon-link"></span>](#welcome-to-github-pages)Propuesta de negocio
-[Presentación Propuesta de Negocio (Diapositiva)](https://github.com/MISO4204-201520/biciapps/blob/master/PresentacionPropuestaDeNegocio.pptx)
-
-[Presentacion](https://drive.google.com/file/d/0B4_A4A477CJES2JibXhDX0pSZUU/view?usp=sharing)
+[Presentación Propuesta de Negocio (Diapositiva)](https://docs.google.com/presentation/d/1d4Mxn49bCuemGWPdBvGVyThKzAH4ypufhr7iY0vKILg/edit#slide=id.p3)
