@@ -10,7 +10,7 @@ Five Software House
 biciApps
 
 ### [<span class="octicon octicon-link"></span>](#designer-templates)Integrantes
-
+__________________________________________________________________________________________________________________
 #####Nombre: Jhon Fredy Gutierrez Quiceno
 
 #####Usuario (GIT): <a href="http://github.com/jfgutierrezq">jfgutierrezq</a>
