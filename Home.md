@@ -85,6 +85,7 @@ ________________________________________________________________________________
 #####Acerca de mí: 
 Ing. Electrónico de la Escuela Colombiana de Ingeniería Julio Garavito. Con más de 5 años de experiencia en el diseño, implementación y desarrollo de software, empleando arquitecturas multicapas. He participado en la creación de varios proyectos en empresas nacionales y multinacionales. Tengo experiencia en la elaboración de aplicaciones Windows, Web ASP.NET, Web ASP.NET MVC, HTML5, CSS, JavaScript y jQuery. Para la creación de servicios web manejando tecnologías como WCF y ASP.NET Web API, empleando diferentes versiones de Visual Studio y utilizando como lenguaje de programación C#.
 __________________________________________________________________________________________________________________
+<img height=140px width=140px src="https://avatars3.githubusercontent.com/u/4823141?v=3&s=400">
 #####Nombre: Germán Leonardo Rojas Muñoz
 
 #####Usuario (GIT): <a href="http://github.com/germanrojas">germanrojas</a>
