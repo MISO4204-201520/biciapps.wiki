@@ -11,6 +11,7 @@ biciApps
 
 ### [<span class="octicon octicon-link"></span>](#designer-templates)Integrantes
 __________________________________________________________________________________________________________________
+<img height=140px width=140px src="https://avatars2.githubusercontent.com/u/13757366?v=3&s=400">
 #####Nombre: Jhon Fredy Gutierrez Quiceno
 
 #####Usuario (GIT): <a href="http://github.com/jfgutierrezq">jfgutierrezq</a>
