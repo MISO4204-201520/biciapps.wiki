@@ -47,6 +47,8 @@ ________________________________________________________________________________
 #####Acerca de mí:
 Ingeniería de Sistemas  de la Universidad Industrial de Santander. Actualmente trabajo como consultora en Halliburton, una empresa dedicada a la prestación de servicios a las compañías del sector de Hidrocarburos. LLevo un año de experiencia trabajando en el soporte a usuarios en las aplicaciones ofrecidas por la empresa y en la acreditación a nivel de software y hardware de una plataforma desarrollada para Ecopetrol.
 __________________________________________________________________________________________________________________
+
+![](https://github.com/le99/delete/blob/master/logi2.jpg)
 #####Nombre: Luis Esteban Flórez Salamanca
 
 #####Usuario (GIT): <a href="http://github.com/le99">le99</a>
