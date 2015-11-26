@@ -1,6 +1,6 @@
 # Entrega Final
 ### Presentación - Diapositiva
-[Presentación]()
+[Presentación](https://drive.google.com/file/d/0B4_A4A477CJET2twSVJZaHZqYzA/view?usp=sharing)
 
 
 ### Video de Funcionamiento del producto (Intermedio o completo)
